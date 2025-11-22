@@ -74,7 +74,7 @@ public class MainActivity extends AppCompatActivity {
                         Location.distanceBetween(userLat, userLon, ABSEN_LAT, ABSEN_LON, result);
                         float jarak = result[0];
 
-                        if (jarak <= 5) {
+                        if (jarak <= 50) {
                             Toast.makeText(MainActivity.this,
                                     "Anda bisa absen",
                                     Toast.LENGTH_SHORT).show();
